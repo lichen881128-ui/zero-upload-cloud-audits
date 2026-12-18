@@ -20,6 +20,7 @@ A curated collection of **read-only diagnostic SQL queries, AWS CLI snippets, an
 | **PgIndexAudit** | PostgreSQL read-only catalog CSV: unused/prefix-redundant indexes (excluding PK/unique/FK/partitioned), `DROP INDEX CONCURRENTLY` + rollback `CREATE` comments | [pgaudit.dkvv.click](https://pgaudit.dkvv.click) |
 | **SnowLeak** | Snowflake `QUERY_HISTORY` + `WAREHOUSE_METERING_HISTORY` CSV: idle warehouses, short-query oversizing, spill-to-remote, DDL & 7-day diff | [snowcheck.dkvv.click](https://snowcheck.dkvv.click) |
 | **dbtRunCheck** | dbt `manifest.json` + `run_results.json`: true DAG critical path, runtime regressions, missing `unique`/`not_null` tests | [dbtdag.dkvv.click](https://dbtdag.dkvv.click) |
+| **BQLeak** | Google BigQuery `INFORMATION_SCHEMA.JOBS_BY_PROJECT` & `TABLE_STORAGE` CSV: $6.25/TiB scan waste, Logical vs. Physical storage (incl. Time Travel & Fail-safe), DDL | [bqleak.dkvv.click](https://bqleak.dkvv.click) |
 
 ### Ops, Auth & E-Commerce Checks
 | Tool | What It Audits Locally / Server-Side | Live Link |
