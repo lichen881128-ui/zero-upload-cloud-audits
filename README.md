@@ -66,6 +66,7 @@ Drop the read-only `pg_stat_user_indexes` + `pg_index` CSV from [pgaudit.dkvv.cl
 
 ## Explicit Privacy & Boundary Note
 
-- **Local-first CSV/JSON/XML auditors** (`CWLogAudit`, `DogLeak`, `PgIndexAudit`, `SnowLeak`, `dbtRunCheck`, `PayoutLedger`, `3PLAudit`, and local-XML mode in `SAMLPreflight`): raw files, SQL identifiers, metric names, and account IDs are parsed locally in a Web Worker and **never uploaded** (verifiable with DevTools Offline enabled). When online on non-sample runs, these pages send a minimal anonymous count/digest (zero raw file contents) for a 7-day validation scoreboard.
+- **Local-first CSV/JSON/XML auditors** (`CWLogAudit`, `DogLeak`, `PgIndexAudit`, `SnowLeak`, `dbtRunCheck`, `PayoutLedger`, `3PLAudit`, and local-XML mode in `SAMLPreflight`): raw files, SQL identifiers, metric names, and account IDs are parsed locally in a Web Worker and **never uploaded** (verifiable with DevTools Offline
+- | **RDSLeak** | AWS RDS & Aurora read-only CLI JSON: Extended Support surcharges (PG 12/14 & MySQL 8.0), orphan manual snapshots (protecting cross-region copies & prod sources), gp2→gp3 & non-prod Multi-AZ | [rdsleak.dkvv.click](https://rdsleak.dkvv.click) |enabled). When online on non-sample runs, these pages send a minimal anonymous count/digest (zero raw file contents) for a 7-day validation scoreboard.
 - **Server-side tools**: `FlowWatchdog` stores monitor receipts/ledgers server-side; `GMC Preflight` fetches public storefront URLs server-side; `SAMLPreflight` optional URL fetch and expiry watches use server-side storage.
 - **Cost figures**: dollar savings estimates are illustrative calculations based on public list prices or user-editable contract rates, not confirmed vendor invoice reductions.
